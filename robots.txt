@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.forsa-anas-print.theworkpc.com/sitemap.xml
